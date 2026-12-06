@@ -335,6 +335,26 @@
             </intent-filter>
         </activity>
 
+        <activity
+            android:name=".coloros"
+            android:exported="false"
+            android:label="ColorOS" >
+            <intent-filter>
+                <action android:name="org.omnirom.WeatherIconPack" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".coloros_dark"
+            android:exported="false"
+            android:label="ColorOS Dark" >
+            <intent-filter>
+                <action android:name="org.omnirom.WeatherIconPack" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+
         <receiver
             android:name=".widget.WeatherAppWidgetProvider"
             android:exported="true"

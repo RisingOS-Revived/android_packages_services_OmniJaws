@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="48dp" android:width="48dp" android:viewportWidth="87.826" android:viewportHeight="87.826"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:translateX="-12.087" android:translateY="-12.737">
+    <path android:fillColor="#ffcc24" android:pathData="M96.39,48.04C96.39,51.54 95.54,54.83 94.03,57.71C93.7,58.33 92.84,58.37 92.38,57.84C89.92,55.01 86.68,52.88 83,51.79C82.64,51.68 82.37,51.39 82.28,51.03C80.23,42.75 74.74,35.82 67.41,31.84C66.73,31.48 66.66,30.51 67.34,30.13C70.12,28.58 73.31,27.7 76.69,27.7C87.57,27.7 96.39,36.81 96.39,48.04Z" android:fillType="evenOdd" />
+    <path android:fillColor="#4d97ff" android:pathData="M32.58,85.6C32.58,85.6 32.58,85.6 32.58,85.6C23.21,85.6 15.61,78.01 15.61,68.64C15.61,60.27 21.67,53.31 29.64,51.92C32.25,41.34 41.8,33.49 53.19,33.49C66.17,33.49 76.76,43.69 77.4,56.52L77.42,56.52C85.46,56.52 91.97,63.03 91.97,71.06C91.97,79.09 85.46,85.6 77.43,85.6V85.6H32.58V85.6Z" android:fillType="evenOdd" />
+    </group>
+</vector>
